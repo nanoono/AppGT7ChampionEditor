@@ -1,0 +1,5 @@
+{
+  "name": "GT7 Manager",
+  "description": "Gestor de campeonatos offline para Gran Turismo 7. Administra pilotos, circuitos y sigue la puntuación de tus torneos personalizados.",
+  "requestFramePermissions": []
+}
