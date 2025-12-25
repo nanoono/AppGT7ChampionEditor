@@ -1,0 +1,18 @@
+
+{
+  "short_name": "GT7 Manager",
+  "name": "GT7 Championship Manager",
+  "icons": [
+    {
+      "src": "https://cdn-icons-png.flaticon.com/512/806/806055.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ],
+  "start_url": ".",
+  "display": "standalone",
+  "theme_color": "#0f172a",
+  "background_color": "#0f172a",
+  "orientation": "portrait"
+}
